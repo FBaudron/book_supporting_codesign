@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Chapter 6 Evaluating on-farm experiments | supporting_codesign_with_data.knit</title>
+<meta name="description" content="In this chapter, we focus on the participatory evaluation of on-farm experiments, involving farmers and other stakeholders (e.g., extension agents, NGOs, local authorities) directly in the...">
+<meta name="generator" content="bookdown 0.44.1 with bs4_book()">
+<meta property="og:title" content="Chapter 6 Evaluating on-farm experiments | supporting_codesign_with_data.knit">
+<meta property="og:type" content="book">
+<meta property="og:description" content="In this chapter, we focus on the participatory evaluation of on-farm experiments, involving farmers and other stakeholders (e.g., extension agents, NGOs, local authorities) directly in the...">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Chapter 6 Evaluating on-farm experiments | supporting_codesign_with_data.knit">
+<meta name="twitter:description" content="In this chapter, we focus on the participatory evaluation of on-farm experiments, involving farmers and other stakeholders (e.g., extension agents, NGOs, local authorities) directly in the...">
+<!-- JS --><script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" crossorigin="anonymous"></script><script src="https://kit.fontawesome.com/6ecbd6c532.js" crossorigin="anonymous"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet">
+<script src="libs/bootstrap-4.6.0/bootstrap.bundle.min.js"></script><script src="libs/bs3compat-0.9.0/transition.js"></script><script src="libs/bs3compat-0.9.0/tabs.js"></script><script src="libs/bs3compat-0.9.0/bs3compat.js"></script><link href="libs/bs4_book-1.0.0/bs4_book.css" rel="stylesheet">
+<script src="libs/bs4_book-1.0.0/bs4_book.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" crossorigin="anonymous"></script><!-- CSS --><style type="text/css">
+    
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  </style>
+<style type="text/css">
+    /* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+        }
+    .hanging div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }
+  </style>
+</head>
+<body data-spy="scroll" data-target="#toc">
+
+<div class="container-fluid">
+<div class="row">
+  <header class="col-sm-12 col-lg-3 sidebar sidebar-book"><a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+
+    <div class="d-flex align-items-start justify-content-between">
+      <h1>
+        <a href="index.html" title=""></a>
+      </h1>
+      <button class="btn btn-outline-primary d-lg-none ml-2 mt-1" type="button" data-toggle="collapse" data-target="#main-nav" aria-expanded="true" aria-controls="main-nav"><i class="fas fa-bars"></i><span class="sr-only">Show table of contents</span></button>
+    </div>
+
+    <div id="main-nav" class="collapse-lg">
+      <form role="search">
+        <input id="search" class="form-control" type="search" placeholder="Search" aria-label="Search">
+</form>
+
+      <nav aria-label="Table of contents"><h2>Table of contents</h2>
+        <ul class="book-toc list-unstyled">
+<li><a class="" href="index.html"><span class="header-section-number">1</span> Introduction</a></li>
+<li><a class="" href="learning-kobotoolbox-and-r.html"><span class="header-section-number">2</span> Learning KoboToolBox and R</a></li>
+<li><a class="" href="baselining.html"><span class="header-section-number">3</span> Baselining</a></li>
+<li><a class="" href="farm-typologies.html"><span class="header-section-number">4</span> Farm typologies</a></li>
+<li><a class="" href="managing-on-farm-experiments.html"><span class="header-section-number">5</span> Managing on-farm experiments</a></li>
+<li><a class="active" href="evaluating-on-farm-experiments.html"><span class="header-section-number">6</span> Evaluating on-farm experiments</a></li>
+<li><a class="" href="scaling.html"><span class="header-section-number">7</span> Scaling</a></li>
+<li><a class="" href="conclusions.html"><span class="header-section-number">8</span> Conclusions</a></li>
+<li><a class="" href="acknowledgments.html">Acknowledgments</a></li>
+<li><a class="" href="references.html">References</a></li>
+</ul>
+
+        <div class="book-extra">
+          
+        </div>
+      </nav>
+</div>
+  </header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><div id="evaluating-on-farm-experiments" class="section level1" number="6">
+<h1>
+<span class="header-section-number">6</span> Evaluating on-farm experiments<a class="anchor" aria-label="anchor" href="#evaluating-on-farm-experiments"><i class="fas fa-link"></i></a>
+</h1>
+<p>In this chapter, we focus on the participatory evaluation of on-farm experiments, involving farmers and other stakeholders (e.g., extension agents, NGOs, local authorities) directly in the interpretation of the results. Building on a dataset covering two seasons (2022/23 and 2023/24) of on-farm trials on pest damage, crop yield, and farmers’ perceptions, we show how results can be explored interactively during field days, feedback meetings, or local workshops using Shiny applications.</p>
+<p>Shiny apps are interactive web applications built directly in R. They allow users to explore data dynamically — e.g., by selecting seasons or indicators — without requiring any programming knowledge. Because graphs and summaries update automatically when the user changes a selection, Shiny provides an intuitive interface for collective interpretation of results. These digital tools also enable farmers to see how their own fields contribute to wider patterns, creating a space where observations, interpretations, and preferences can be discussed openly. In this way, the Shiny app acts as a bridge between quantitative measurements and farmers’ qualitative, experiential knowledge, helping transform experimental results into practical insights for decision-making.</p>
+<p>Download the dataset used throughout this chapter here: <a href="https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/Data%20for%20shiny%20Mbire.xlsx" class="uri">https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/Data%20for%20shiny%20Mbire.xlsx</a>.</p>
+<p>The data were collected on sorghum over two seasons and include pest incidence and severity, crop yield, and farmers’ overall evaluation of the three experimental treatments: conventional practice (CONV), conservation agriculture (CA), and push–pull (PPULL). The next code chunk loads the raw dataset, prepares factor variables, and separates the two seasons for later comparisons.</p>
+<p>A standalone R script containing the full workflow below is available at the following link: <a href="https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/visualization_of_treatments_performance.R" class="uri">https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/visualization_of_treatments_performance.R</a>.</p>
+<div id="visualization-of-treatments-performance" class="section level2" number="6.1">
+<h2>
+<span class="header-section-number">6.1</span> Visualization of treatments’ performance<a class="anchor" aria-label="anchor" href="#visualization-of-treatments-performance"><i class="fas fa-link"></i></a>
+</h2>
+<p>Before introducing the interactive application, we build the graphs that will later be embedded in the Shiny interface, using data from the 2022/23 season (the app will allow the user to switch between this season and 2023/24).</p>
+<p>We begin by clearing the workspace, loading the required packages, importing the dataset, and splitting it into separate objects for the two seasons.</p>
+<pre class="text"><code>rm(list = ls())
+
+if (!require("openxlsx")) install.packages("openxlsx")
+if (!require("ggplot2")) install.packages("ggplot2")
+if (!require("ggdist")) install.packages("ggdist")
+if (!require("ggthemes")) install.packages("ggthemes")
+if (!require("egg")) install.packages("egg")
+if (!require("ggradar")) install.packages("ggradar")
+
+library(openxlsx)
+library(ggplot2)
+library(ggdist)
+library(ggthemes)
+library(egg)
+library(ggradar)
+
+data = read.xlsx("DATA FOR SHINY.xlsx", sheet = 1)
+
+data$Treatment = factor(data$Treatment, levels = c("CONV", "CA", "PPULL"))
+
+data_2022_23 = subset(data, Season == "2022/23")
+data_2023_24 = subset(data, Season == "2023/24")</code></pre>
+<div id="pest-pressure-in-different-treatments" class="section level3" number="6.1.1">
+<h3>
+<span class="header-section-number">6.1.1</span> Pest pressure in different treatments<a class="anchor" aria-label="anchor" href="#pest-pressure-in-different-treatments"><i class="fas fa-link"></i></a>
+</h3>
+<p>We first explore pest pressure by visualising incidence and severity for three major pests: armoured cricket, fall armyworm, and stemborer. We combine half-eye distributions, boxplots, and jittered points to convey both the central tendencies and underlying variability across farmers’ fields. We use the the R packages <strong>ggplot2</strong> <span class="citation">(<a href="references.html#ref-ggplot2">Wickham 2016</a>)</span> and <strong>ggdist</strong> <span class="citation">(<a href="references.html#ref-ggdist">Kay 2025</a>)</span>.</p>
+<pre class="text"><code>cri = data_2022_23[, c(1:3, 4:5)]
+names(cri)[4] = "Incidence"
+names(cri)[5] = "Severity"
+
+faw = data_2022_23[, c(1:3, 6:7)]
+names(faw)[4] = "Incidence"
+names(faw)[5] = "Severity"
+
+stm = data_2022_23[, c(1:3, 8:9)]
+names(stm)[4] = "Incidence"
+names(stm)[5] = "Severity"
+
+
+p1 = ggplot(cri, aes(x = Treatment, y = Incidence, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Armored cricket - Incidence (%)") +
+    theme(legend.position = "none", plot.title = element_text(size = 16, face = "bold",
+        margin = ggplot2::margin(0, 0, 10, 0)), axis.text = element_text(size = 10),
+        axis.title = element_blank(), legend.title = element_blank()) + coord_flip()
+
+p2 = ggplot(faw, aes(x = Treatment, y = Incidence, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Fall armyworm - Incidence (%)") +
+    theme(legend.position = "none", plot.title = element_text(size = 16, face = "bold",
+        margin = ggplot2::margin(0, 0, 10, 0)), axis.text = element_text(size = 10),
+        axis.title = element_blank(), legend.title = element_blank()) + coord_flip()
+
+p3 = ggplot(stm, aes(x = Treatment, y = Incidence, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Stemborer - Incidence (%)") + theme(legend.position = "none",
+    plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0,
+        0, 10, 0)), axis.text = element_text(size = 10), axis.title = element_blank(),
+    legend.title = element_blank()) + coord_flip()
+
+p4 = ggplot(cri, aes(x = Treatment, y = Severity, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Armored cricket - Severity (1-9)") +
+    theme(legend.position = "none", plot.title = element_text(size = 16, face = "bold",
+        margin = ggplot2::margin(0, 0, 10, 0)), axis.text = element_text(size = 10),
+        axis.title = element_blank(), legend.title = element_blank()) + coord_flip()
+
+p5 = ggplot(faw, aes(x = Treatment, y = Severity, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Fall armyworm - Severity (1-9)") +
+    theme(legend.position = "none", plot.title = element_text(size = 16, face = "bold",
+        margin = ggplot2::margin(0, 0, 10, 0)), axis.text = element_text(size = 10),
+        axis.title = element_blank(), legend.title = element_blank()) + coord_flip()
+
+p6 = ggplot(stm, aes(x = Treatment, y = Severity, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Stemborer - Severity (1-9)") + theme(legend.position = "none",
+    plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0,
+        0, 10, 0)), axis.text = element_text(size = 10), axis.title = element_blank(),
+    legend.title = element_blank()) + coord_flip()
+
+ggarrange(p1, p4, p2, p5, p3, p6, ncol = 2, nrow = 3, widths = c(1, 1), heights = c(1,
+    1, 1))</code></pre>
+<div class="inline-figure"><img src="supporting_codesign_with_data_files/figure-html/unnamed-chunk-106-1.png" width="100%" style="display: block; margin: auto;"></div>
+</div>
+<div id="productivity-of-different-treatments" class="section level3" number="6.1.2">
+<h3>
+<span class="header-section-number">6.1.2</span> Productivity of different treatments<a class="anchor" aria-label="anchor" href="#productivity-of-different-treatments"><i class="fas fa-link"></i></a>
+</h3>
+<p>In the next set of graphs, we show grain and biomass yields for each treatment. As for the previous panel of graphs, We use half-eye distributions, boxplots and jittered points.</p>
+<pre class="text"><code>yldcrl = data_2022_23[, c(1:3, 10:11)]
+yldcrl = unique(yldcrl)
+
+p7 = ggplot(yldcrl, aes(x = Treatment, y = YLD, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Cereal yield - Grain (t/ha)") +
+    theme(legend.position = "none", plot.title = element_text(size = 16, face = "bold",
+        margin = ggplot2::margin(0, 0, 10, 0)), axis.text = element_text(size = 10),
+        axis.title = element_blank(), legend.title = element_blank()) + coord_flip()
+
+p8 = ggplot(yldcrl, aes(x = Treatment, y = BIO, fill = Treatment)) + ggdist::stat_halfeye(adjust = 0.6,
+    width = 0.4, .width = 0, justification = -0.4, point_colour = NA, alpha = 0.5,
+    color = "black") + geom_boxplot(width = 0.2, outlier.shape = NA, alpha = 0.5) +
+    geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1,
+        width = 0.1)) + scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+    ylab("") + xlab("") + theme_few() + ggtitle("Cereal yield - Biomass (t/ha)") +
+    theme(legend.position = "none", plot.title = element_text(size = 16, face = "bold",
+        margin = ggplot2::margin(0, 0, 10, 0)), axis.text = element_text(size = 10),
+        axis.title = element_blank(), legend.title = element_blank()) + coord_flip()
+
+ggarrange(p7, p8, ncol = 2, nrow = 1, widths = c(1, 1), heights = c(1))</code></pre>
+<div class="inline-figure"><img src="supporting_codesign_with_data_files/figure-html/unnamed-chunk-107-1.png" width="100%" style="display: block; margin: auto;"></div>
+</div>
+<div id="rating-of-treatments-by-different-demographic-groups" class="section level3" number="6.1.3">
+<h3>
+<span class="header-section-number">6.1.3</span> Rating of treatments by different demographic groups<a class="anchor" aria-label="anchor" href="#rating-of-treatments-by-different-demographic-groups"><i class="fas fa-link"></i></a>
+</h3>
+<p>In the last set of plot, we compare how different demographic groups — older females, older males, young females, and young males — evaluated the three treatments using radar plots built with the R package <strong>ggradar</strong> <span class="citation">(<a href="references.html#ref-ggradar">Bion 2023</a>)</span>.</p>
+<p>The plots below display the composite scores for each group, allowing a visualization of convergences and divergences in perceptions.</p>
+<pre class="text"><code>of = data_2022_23[, c(1:2, 12:18)]
+of$Group = rep("Older females", nrow(of))
+of = unique(of)
+
+om = data_2022_23[, c(1:2, 19:25)]
+om$Group = rep("Older males", nrow(om))
+om = unique(om)
+
+yf = data_2022_23[, c(1:2, 26:32)]
+yf$Group = rep("Young females", nrow(yf))
+yf = unique(yf)
+
+ym = data_2022_23[, c(1:2, 33:39)]
+ym$Group = rep("Young males", nrow(ym))
+ym = unique(ym)
+
+names(of)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+    "Soil")
+
+names(om)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+    "Soil")
+
+names(yf)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+    "Soil")
+
+names(ym)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+    "Soil")
+
+rat = rbind(of, om, yf, ym)
+
+conv = subset(rat, Treatment == "CONV")
+ca = subset(rat, Treatment == "CA")
+ppull = subset(rat, Treatment == "PPULL")
+
+p9 = ggradar(conv[, c(10, 3:9)], plot.title = "Conventional Practice", values.radar = c("0",
+    "5", "10"), grid.min = 0, grid.mid = 5, grid.max = 10, group.line.width = 1,
+    group.point.size = 3, group.colours = c("#FCA50AFF", "#DD513AFF", "#932667FF",
+        "#420A68FF"), fill = TRUE, fill.alpha = 0.2, background.circle.colour = "white",
+    gridline.mid.colour = "grey", legend.position = "none") + theme(plot.title = element_text(size = 18,
+    face = "bold", hjust = 0.5))
+
+p10 = ggradar(ca[, c(10, 3:9)], plot.title = "Conservation Agriculture", values.radar = c("0",
+    "5", "10"), grid.min = 0, grid.mid = 5, grid.max = 10, group.line.width = 1,
+    group.point.size = 3, group.colours = c("#FCA50AFF", "#DD513AFF", "#932667FF",
+        "#420A68FF"), fill = TRUE, fill.alpha = 0.2, background.circle.colour = "white",
+    gridline.mid.colour = "grey", legend.position = "bottom") + theme(plot.title = element_text(size = 18,
+    face = "bold", hjust = 0.5))
+
+
+p11 = ggradar(ppull[, c(10, 3:9)], plot.title = "Push-Pull", values.radar = c("0",
+    "5", "10"), grid.min = 0, grid.mid = 5, grid.max = 10, group.line.width = 1,
+    group.point.size = 3, group.colours = c("#FCA50AFF", "#DD513AFF", "#932667FF",
+        "#420A68FF"), fill = TRUE, fill.alpha = 0.2, background.circle.colour = "white",
+    gridline.mid.colour = "grey", legend.position = "none") + theme(plot.title = element_text(size = 18,
+    face = "bold", hjust = 0.5))
+
+
+ggarrange(p9, p10, p11, ncol = 3, nrow = 1, widths = c(1, 1, 1), heights = c(1))</code></pre>
+<div class="inline-figure"><img src="supporting_codesign_with_data_files/figure-html/unnamed-chunk-108-1.png" width="100%" style="display: block; margin: auto;"></div>
+</div>
+</div>
+<div id="shiny-app" class="section level2" number="6.2">
+<h2>
+<span class="header-section-number">6.2</span> Shiny app<a class="anchor" aria-label="anchor" href="#shiny-app"><i class="fas fa-link"></i></a>
+</h2>
+<div id="decription-of-a-shiny-app" class="section level3" number="6.2.1">
+<h3>
+<span class="header-section-number">6.2.1</span> Decription of a Shiny app<a class="anchor" aria-label="anchor" href="#decription-of-a-shiny-app"><i class="fas fa-link"></i></a>
+</h3>
+<p>A Shiny application is built around two core components: the user interface and the server logic. The user interface (ui) defines what participants see on the screen: dropdown menus (e.g., to choose a season), tabs to navigate between indicators, and the spaces where plots or tables will appear. It provides the visual structure of the app and determines how users interact with the data.</p>
+<p>The server component is where the analytical work takes place. It receives the user’s selections, filters or processes the data accordingly, performs calculations or summarisation, and generates the updated plots and tables that appear on the screen.</p>
+<p>Several R packages support this process. The core package is <strong>shiny</strong> <span class="citation">(<a href="references.html#ref-shiny">Chang et al. 2024</a>)</span>, which provides the framework for building reactive web applications. Two additional packages improve the user experience of the app. <strong>bslib</strong> <span class="citation">(<a href="references.html#ref-bslib">Sievert, Cheng, and Aden-Buie 2025</a>)</span> allows customisation of the app’s appearance using Bootstrap themes, making the layout cleaner and compatible across devices. <strong>shinycssloaders</strong> <span class="citation">(<a href="references.html#ref-shinycssloaders">Attali and Sali 2024</a>)</span> adds animated loading indicators (‘spinners’) to plots so that users immediately see when a graph is being recalculated, which is helpful when working with larger datasets.</p>
+<p>What makes Shiny powerful is its use of reactive programming. Whenever a user changes a selection—choosing a different indicator or switching seasons—the app automatically re-runs only the parts of the code affected by that change and updates the outputs instantly. This creates the experience of a live, responsive system, even though all processing occurs within R. Thanks to this structure, Shiny apps can serve as accessible interfaces to complex datasets, allowing farmers and other stakeholders to explore results interactively and contribute to the interpretation.</p>
+</div>
+<div id="example-of-a-shiny-app" class="section level3" number="6.2.2">
+<h3>
+<span class="header-section-number">6.2.2</span> Example of a Shiny app<a class="anchor" aria-label="anchor" href="#example-of-a-shiny-app"><i class="fas fa-link"></i></a>
+</h3>
+<p>The Shiny script below reproduces the interactive application used in this chapter. It allows users to visualize the graphs developed above for a selected season and to explore three domains: pest damage, crop yield, and farmers’ perceptions.</p>
+<p>A standalone R script for the app is available at the following link: <a href="https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/app.R" class="uri">https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/app.R</a>.</p>
+<pre class="text"><code><a href="https://ycphs.github.io/openxlsx/index.html">library(openxlsx)
+library(ggplot2)
+library(ggdist)
+library(ggthemes)
+library(egg)
+library(ggradar)
+library(shiny)
+library(bslib)
+library(shinycssloaders)
+
+data = read.xlsx("DATA FOR SHINY.xlsx", sheet = 1)
+
+data$Treatment = factor(data$Treatment, levels = c("CONV", "CA", "PPULL"))
+
+data_2022_23 = subset(data, Season == "2022/23")
+data_2023_24 = subset(data, Season == "2023/24")
+
+
+# user interface
+
+ui = fluidPage(
+  theme = bs_theme(version = 5, bootswatch = "flatly"),
+
+  titlePanel(
+    h2("AEI-Zimbabwe On-Farm Experiments Evaluation App (Mbire)",
+       style = "font-size: 24px; font-weight: bold;")
+  ),
+
+  sidebarLayout(
+    sidebarPanel(
+      selectInput(inputId = "dataset",
+                  label = "Choose season:",
+                  choices = c("2022/23", "2023/24"))
+    ),
+
+    mainPanel(
+      tabsetPanel(type = "tabs",
+                  tabPanel("Pest damage", withSpinner(plotOutput("plot1"))),
+                  tabPanel("Crop yield", withSpinner(plotOutput("plot2"))),
+                  tabPanel("Farmer perception", withSpinner(plotOutput("plot3")))
+      )
+    )
+  )
+)
+
+
+# Server logic
+
+server = function(input, output) {
+
+  datasetInput = reactive({
+    switch(input$dataset,
+           "2022/23" = data_2022_23,
+           "2023/24" = data_2023_24)
+  })
+
+  output$plot1 = renderPlot({
+    data = datasetInput()
+
+    cri = data[, c(1:3, 4:5)]
+    names(cri)[4] = "Incidence"
+    names(cri)[5] = "Severity"
+
+    faw = data[, c(1:3, 6:7)]
+    names(faw)[4] = "Incidence"
+    names(faw)[5] = "Severity"
+
+    stm = data[, c(1:3, 8:9)]
+    names(stm)[4] = "Incidence"
+    names(stm)[5] = "Severity"
+
+    p1 = ggplot(cri, aes(x = Treatment, y = Incidence, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Armored cricket - Incidence (%)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    p2 = ggplot(faw, aes(x = Treatment, y = Incidence, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Fall armyworm - Incidence (%)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    p3 = ggplot(stm, aes(x = Treatment, y = Incidence, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Stemborer - Incidence (%)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    p4 = ggplot(cri, aes(x = Treatment, y = Severity, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Armored cricket - Severity (1-9)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    p5 = ggplot(faw, aes(x = Treatment, y = Severity, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Fall armyworm - Severity (1-9)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    p6 = ggplot(stm, aes(x = Treatment, y = Severity, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Stemborer - Severity (1-9)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    ggarrange(p1, p4, p2, p5, p3, p6,
+                     ncol = 2, nrow = 3, widths = c(1, 1), heights = c(1, 1, 1))
+
+  }, height = 480)
+
+
+  output$plot2 = renderPlot({
+    data = datasetInput()
+
+    yldcrl = data[, c(1:3, 10:11)]
+    yldcrl = unique(yldcrl)
+
+    p7 = ggplot(yldcrl, aes(x = Treatment, y = YLD, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Cereal yield - Grain (t/ha)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    p8 = ggplot(yldcrl, aes(x = Treatment, y = BIO, fill = Treatment)) +
+      ggdist::stat_halfeye(adjust = 0.6, width = 0.4, .width = 0, justification = -.4, point_colour = NA, alpha = 0.5, color = "black") +
+      geom_boxplot(width = .2, outlier.shape = NA, alpha = 0.5) +
+      geom_point(shape = 21, size = 2, alpha = 0.5, position = position_jitter(seed = 1, width = .1)) +
+      scale_fill_manual(values = c("#FCA50AFF", "#DD513AFF", "#932667FF")) +
+      ylab("") + xlab("") +
+      theme_few() +
+      ggtitle("Cereal yield - Biomass (t/ha)") +
+      theme(legend.position = "none",
+            plot.title = element_text(size = 16, face = "bold", margin = ggplot2::margin(0, 0, 10, 0)),
+            axis.text = element_text(size = 10),
+            axis.title = element_blank(),
+            legend.title = element_blank()) +
+      coord_flip()
+
+    ggarrange(p7, p8,
+                     ncol = 2, nrow = 1, widths = c(1, 1), heights = c(1))
+
+  }, height = 480)
+
+
+  output$plot3 = renderPlot({
+    data = datasetInput()
+
+    of = data[, c(1:2, 12:18)]
+    of$Group = rep("Older females", nrow(of))
+    of = unique(of)
+
+    om = data[, c(1:2, 19:25)]
+    om$Group = rep("Older males", nrow(om))
+    om = unique(om)
+
+    yf = data[, c(1:2, 26:32)]
+    yf$Group = rep("Young females", nrow(yf))
+    yf = unique(yf)
+
+    ym = data[, c(1:2, 33:39)]
+    ym$Group = rep("Young males", nrow(ym))
+    ym = unique(ym)
+
+    names(of)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+                          "Soil")
+
+    names(om)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+                          "Soil")
+
+    names(yf)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+                          "Soil")
+
+    names(ym)[c(3:9)] = c("Grain", "Biomass", "Inputs", "Labour", "Pests", "Drought",
+                          "Soil")
+
+    rat = rbind(of, om, yf, ym)
+
+    conv = subset(rat, Treatment == "CONV")
+    ca = subset(rat, Treatment == "CA")
+    ppull = subset(rat, Treatment == "PPULL")
+
+    p9 = ggradar(
+      conv[, c(10, 3:9)],
+      plot.title = "Conventional Practice",
+      values.radar = c("0", "5", "10"),
+      grid.min = 0, grid.mid = 5, grid.max = 10,
+      group.line.width = 1,
+      group.point.size = 3,
+      group.colours = c("#FCA50AFF", "#DD513AFF", "#932667FF", "#420A68FF"),
+      fill = TRUE, fill.alpha = 0.2,
+      background.circle.colour = "white",
+      gridline.mid.colour = "grey",
+      legend.position = "none") +
+      theme(plot.title = element_text(size = 18, face = "bold", hjust = 0.5))
+
+    p10 = ggradar(
+      ca[, c(10, 3:9)],
+      plot.title = "Conservation Agriculture",
+      values.radar = c("0", "5", "10"),
+      grid.min = 0, grid.mid = 5, grid.max = 10,
+      group.line.width = 1,
+      group.point.size = 3,
+      group.colours = c("#FCA50AFF", "#DD513AFF", "#932667FF", "#420A68FF"),
+      fill = TRUE, fill.alpha = 0.2,
+      background.circle.colour = "white",
+      gridline.mid.colour = "grey",
+      legend.position = "bottom") +
+      theme(plot.title = element_text(size = 18, face = "bold", hjust = 0.5))
+
+    p11 = ggradar(
+      ppull[, c(10, 3:9)],
+      plot.title = "Push-Pull",
+      values.radar = c("0", "5", "10"),
+      grid.min = 0, grid.mid = 5, grid.max = 10,
+      group.line.width = 1,
+      group.point.size = 3,
+      group.colours = c("#FCA50AFF", "#DD513AFF", "#932667FF", "#420A68FF"),
+      fill = TRUE, fill.alpha = 0.2,
+      background.circle.colour = "white",
+      gridline.mid.colour = "grey",
+      legend.position = "none") +
+      theme(plot.title = element_text(size = 18, face = "bold", hjust = 0.5))
+
+    ggarrange(p9, p10, p11,
+                     ncol = 3, nrow = 1, widths = c(1, 1, 1), heights=c(1))
+
+  }, height = 480)
+
+}
+
+
+# Run the app
+
+shinyApp(ui, server)</a></code></pre>
+<p>The deployed app is accessible here: <a href="https://fredericbaudron.shinyapps.io/on_farm_experiments_evaluation_app/" class="uri">https://fredericbaudron.shinyapps.io/on_farm_experiments_evaluation_app/</a>.</p>
+
+</div>
+</div>
+</div>
+  <div class="chapter-nav">
+<div class="prev"><a href="managing-on-farm-experiments.html"><span class="header-section-number">5</span> Managing on-farm experiments</a></div>
+<div class="next"><a href="scaling.html"><span class="header-section-number">7</span> Scaling</a></div>
+</div></main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
+    <nav id="toc" data-toggle="toc" aria-label="On this page"><h2>On this page</h2>
+      <ul class="nav navbar-nav">
+<li><a class="nav-link" href="#evaluating-on-farm-experiments"><span class="header-section-number">6</span> Evaluating on-farm experiments</a></li>
+<li>
+<a class="nav-link" href="#visualization-of-treatments-performance"><span class="header-section-number">6.1</span> Visualization of treatments’ performance</a><ul class="nav navbar-nav">
+<li><a class="nav-link" href="#pest-pressure-in-different-treatments"><span class="header-section-number">6.1.1</span> Pest pressure in different treatments</a></li>
+<li><a class="nav-link" href="#productivity-of-different-treatments"><span class="header-section-number">6.1.2</span> Productivity of different treatments</a></li>
+<li><a class="nav-link" href="#rating-of-treatments-by-different-demographic-groups"><span class="header-section-number">6.1.3</span> Rating of treatments by different demographic groups</a></li>
+</ul>
+</li>
+<li>
+<a class="nav-link" href="#shiny-app"><span class="header-section-number">6.2</span> Shiny app</a><ul class="nav navbar-nav">
+<li><a class="nav-link" href="#decription-of-a-shiny-app"><span class="header-section-number">6.2.1</span> Decription of a Shiny app</a></li>
+<li><a class="nav-link" href="#example-of-a-shiny-app"><span class="header-section-number">6.2.2</span> Example of a Shiny app</a></li>
+</ul>
+</li>
+</ul>
+
+      <div class="book-extra">
+        <ul class="list-unstyled">
+          
+        </ul>
+</div>
+    </nav>
+</div>
+
+</div>
+</div> <!-- .container -->
+
+<footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
+
+  <div class="col-12 col-md-6 mt-3">
+    <p>"<strong></strong>" was written by . </p>
+  </div>
+
+  <div class="col-12 col-md-6 mt-3">
+    <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>
+  </div>
+
+</div></div>
+</footer>
+</body>
+</html>

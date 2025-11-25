@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Chapter 2 Learning KoboToolBox and R | supporting_codesign_with_data.knit</title>
+<meta name="description" content="2.1 A quick tutorial on KoboToolbox To get familiar with KoboToolBox, follow the steps below.  2.1.1 Building a simple form manually Sign in: https://kf.kobotoolbox.org/accounts/login/?next=/#/...">
+<meta name="generator" content="bookdown 0.44.1 with bs4_book()">
+<meta property="og:title" content="Chapter 2 Learning KoboToolBox and R | supporting_codesign_with_data.knit">
+<meta property="og:type" content="book">
+<meta property="og:description" content="2.1 A quick tutorial on KoboToolbox To get familiar with KoboToolBox, follow the steps below.  2.1.1 Building a simple form manually Sign in: https://kf.kobotoolbox.org/accounts/login/?next=/#/...">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Chapter 2 Learning KoboToolBox and R | supporting_codesign_with_data.knit">
+<meta name="twitter:description" content="2.1 A quick tutorial on KoboToolbox To get familiar with KoboToolBox, follow the steps below.  2.1.1 Building a simple form manually Sign in: https://kf.kobotoolbox.org/accounts/login/?next=/#/...">
+<!-- JS --><script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" crossorigin="anonymous"></script><script src="https://kit.fontawesome.com/6ecbd6c532.js" crossorigin="anonymous"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet">
+<script src="libs/bootstrap-4.6.0/bootstrap.bundle.min.js"></script><script src="libs/bs3compat-0.9.0/transition.js"></script><script src="libs/bs3compat-0.9.0/tabs.js"></script><script src="libs/bs3compat-0.9.0/bs3compat.js"></script><link href="libs/bs4_book-1.0.0/bs4_book.css" rel="stylesheet">
+<script src="libs/bs4_book-1.0.0/bs4_book.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" crossorigin="anonymous"></script><!-- CSS --><style type="text/css">
+    
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  </style>
+<style type="text/css">
+    /* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+        }
+    .hanging div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }
+  </style>
+</head>
+<body data-spy="scroll" data-target="#toc">
+
+<div class="container-fluid">
+<div class="row">
+  <header class="col-sm-12 col-lg-3 sidebar sidebar-book"><a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+
+    <div class="d-flex align-items-start justify-content-between">
+      <h1>
+        <a href="index.html" title=""></a>
+      </h1>
+      <button class="btn btn-outline-primary d-lg-none ml-2 mt-1" type="button" data-toggle="collapse" data-target="#main-nav" aria-expanded="true" aria-controls="main-nav"><i class="fas fa-bars"></i><span class="sr-only">Show table of contents</span></button>
+    </div>
+
+    <div id="main-nav" class="collapse-lg">
+      <form role="search">
+        <input id="search" class="form-control" type="search" placeholder="Search" aria-label="Search">
+</form>
+
+      <nav aria-label="Table of contents"><h2>Table of contents</h2>
+        <ul class="book-toc list-unstyled">
+<li><a class="" href="index.html"><span class="header-section-number">1</span> Introduction</a></li>
+<li><a class="active" href="learning-kobotoolbox-and-r.html"><span class="header-section-number">2</span> Learning KoboToolBox and R</a></li>
+<li><a class="" href="baselining.html"><span class="header-section-number">3</span> Baselining</a></li>
+<li><a class="" href="farm-typologies.html"><span class="header-section-number">4</span> Farm typologies</a></li>
+<li><a class="" href="managing-on-farm-experiments.html"><span class="header-section-number">5</span> Managing on-farm experiments</a></li>
+<li><a class="" href="evaluating-on-farm-experiments.html"><span class="header-section-number">6</span> Evaluating on-farm experiments</a></li>
+<li><a class="" href="scaling.html"><span class="header-section-number">7</span> Scaling</a></li>
+<li><a class="" href="conclusions.html"><span class="header-section-number">8</span> Conclusions</a></li>
+<li><a class="" href="acknowledgments.html">Acknowledgments</a></li>
+<li><a class="" href="references.html">References</a></li>
+</ul>
+
+        <div class="book-extra">
+          
+        </div>
+      </nav>
+</div>
+  </header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><div id="learning-kobotoolbox-and-r" class="section level1" number="2">
+<h1>
+<span class="header-section-number">2</span> Learning KoboToolBox and R<a class="anchor" aria-label="anchor" href="#learning-kobotoolbox-and-r"><i class="fas fa-link"></i></a>
+</h1>
+<div id="a-quick-tutorial-on-kobotoolbox" class="section level2" number="2.1">
+<h2>
+<span class="header-section-number">2.1</span> A quick tutorial on KoboToolbox<a class="anchor" aria-label="anchor" href="#a-quick-tutorial-on-kobotoolbox"><i class="fas fa-link"></i></a>
+</h2>
+<p>To get familiar with KoboToolBox, follow the steps below.</p>
+<div id="building-a-simple-form-manually" class="section level3" number="2.1.1">
+<h3>
+<span class="header-section-number">2.1.1</span> Building a simple form manually<a class="anchor" aria-label="anchor" href="#building-a-simple-form-manually"><i class="fas fa-link"></i></a>
+</h3>
+<ul>
+<li>Sign in: <a href="https://kf.kobotoolbox.org/accounts/login/?next=/#/" class="uri">https://kf.kobotoolbox.org/accounts/login/?next=/#/</a>
+</li>
+<li>Click ‘New’ –&gt; ‘Build from scratch’ –&gt; Enter project name (‘test’) –&gt; click ‘Create project’ (Sector and Country are compulsory: you can enter ‘Humanitarian - Food Security’ and ‘Zimbabwe’)</li>
+<li>Click ‘+’ –&gt; click ‘Add question’ –&gt; click ‘Text’ –&gt; replace ‘New question’ by ‘Name of the head of the household’</li>
+<li>Click on ‘Setting’ (cog on the right side of the question box) –&gt; click ‘Yes’ in ‘Mandatory response’</li>
+<li>Click on the lower ‘+’ sign –&gt; click ‘Add question’ –&gt; click ‘Number –&gt; replace ’Enter a number’ by ‘Age of the head of the household’. Make the response mandatory.</li>
+<li>Add a validation criterion. Click on ‘Settings’ –&gt; click on ‘Validation criteria’ (left part of the frame) –&gt; make the criteria ‘Less than or equal to’ 100.</li>
+<li>Click on the lower ‘+’ sign –&gt; click ‘Add question’ –&gt; click ‘Select one’ –&gt; replace ‘New question’ by ‘Did you grow maize during the last season?’ –&gt; replace ‘Option 1’ by ‘Yes’ and ‘Option 2’ by ‘No’. Make the response mandatory.</li>
+<li>Click on the lower ‘+’ sign –&gt; click ‘Add question’ –&gt; click ‘Date’ –&gt; replace ‘Enter a date’ by ‘Planting date’.</li>
+<li>Add a skip logic. Click on ‘Settings’ –&gt; click on ‘Skip logic’ (left part of the frame) –&gt; click on ‘Add a condition’ –&gt; select ‘Did you grow maize during the last season?’ –&gt; keep the logic ‘Yes’</li>
+<li>Click on the lower ‘+’ sign –&gt; click ‘Add question’ –&gt; click ‘Ranking’ –&gt; replace ‘New question’ by ‘Reason to grow maize’ –&gt; add a second choice –&gt; Make 3 items to be ranked: food, income, and feed. Add the same skip logic as for ‘Planting date’ (only if the response to ‘Did you grow maize during the last season?’ is ‘Yes’</li>
+<li>Click on the lower ‘+’ sign –&gt; click ‘Add question’ –&gt; click ‘Point’</li>
+<li>Click on the lower ‘+’ sign –&gt; click ‘Add question’ –&gt; click ‘Acknowledge’ –&gt; replace ‘Acknowledge’ by ‘Do you agree to be part of this survey?’. Drag this question so it becomes the first question.</li>
+<li>Click ‘Save’ (top right corner)</li>
+<li>Preview the form (eye icon, top left corner)</li>
+<li>Close the form. And deploy the form (if you don’t see the function to deploy, retrieve the test form in ‘Drafts’)</li>
+</ul>
+</div>
+<div id="filling-forms-on-your-android-device" class="section level3" number="2.1.2">
+<h3>
+<span class="header-section-number">2.1.2</span> Filling forms on your android device<a class="anchor" aria-label="anchor" href="#filling-forms-on-your-android-device"><i class="fas fa-link"></i></a>
+</h3>
+<ul>
+<li>Follow the steps here: <a href="https://support.kobotoolbox.org/en/articles/592395-collecting-data-with-kobocollect-on-android" class="uri">https://support.kobotoolbox.org/en/articles/592395-collecting-data-with-kobocollect-on-android</a>
+</li>
+<li>Use this URL: <a href="https://kc.kobotoolbox.org" class="uri">https://kc.kobotoolbox.org</a>, your user name and your password</li>
+<li>Go to ‘Get a Blank Form’, and get the form ‘test’</li>
+<li>Go to ‘Fill a Blank Form’, select your form, fill it up, and save</li>
+</ul>
+</div>
+<div id="visualizing-and-downloading-the-collected-data-on-your-computer" class="section level3" number="2.1.3">
+<h3>
+<span class="header-section-number">2.1.3</span> Visualizing and downloading the collected data on your computer<a class="anchor" aria-label="anchor" href="#visualizing-and-downloading-the-collected-data-on-your-computer"><i class="fas fa-link"></i></a>
+</h3>
+<ul>
+<li>Go to ‘Summary’. Check that your entry(ies) is(are) there.</li>
+<li>Go to ‘Data’. Inspect the data.</li>
+<li>Go to ‘Map’ (top left of the ‘Data’ tab, bottom of the menu)</li>
+<li>Go to ‘Download’ –&gt; Click on ‘Export’ –&gt; Click on ‘Download’ in the section ‘Exports’. You have your data ready for analysis!</li>
+</ul>
+</div>
+<div id="saving-a-pdf-of-your-questionnaire-to-share-with-colleagues" class="section level3" number="2.1.4">
+<h3>
+<span class="header-section-number">2.1.4</span> Saving a PDF of your questionnaire to share with colleagues<a class="anchor" aria-label="anchor" href="#saving-a-pdf-of-your-questionnaire-to-share-with-colleagues"><i class="fas fa-link"></i></a>
+</h3>
+<ul>
+<li>Click on form preview (eye icon, top left corner)</li>
+<li>Click on ‘Print’</li>
+<li>Change ‘Destination’ into ‘Save as PDF’</li>
+</ul>
+</div>
+<div id="working-with-an-xlsform" class="section level3" number="2.1.5">
+<h3>
+<span class="header-section-number">2.1.5</span> Working with an XLSForm<a class="anchor" aria-label="anchor" href="#working-with-an-xlsform"><i class="fas fa-link"></i></a>
+</h3>
+<ul>
+<li>Click on ‘Form’ –&gt; Click on ‘More action’ (‘…’) –&gt; Click on ‘Download XLS’.</li>
+<li>Take a moment to study the content of the tab ‘survey’ and the tab ‘choices’. The tab ‘survey’ contains all your questions (in the order they appear in your form). The tab ‘choices’ contains all the factorial choices for your questions ‘Select one’</li>
+<li>Save the XLS Form as ‘test2.xls’</li>
+<li>Change the list name for the question ‘Did you grow maize last season’ into ‘maize’, in both the ‘survey’ and the ‘choices’ tabs.</li>
+<li>Change the list name for the question ‘Reason to grow maize’ into ‘reason’, in both the ‘survey’ and the ‘choices’ tabs.</li>
+<li>In the ‘survey’ tab, make all the answers as ‘required’ (except for geopoint) by changing ‘false’ into ‘true’</li>
+<li>In the ‘survey’ tab, column ‘name’, simplify variable names (be careful spaces are not allowed!) into: ‘Name’, ‘Age’, ‘Maize’, ‘Pdate’, ‘Reason’, ‘Reason_label’. Remember to make the same changes in the ‘relevant’ column (e.g., change ‘Did_you_grow_maize_during_the_’ to ‘Maize’)</li>
+<li>Create a question ‘Sex of the head of the household’ under the question ‘Name of the head of the household’. In the ‘survey’ tab, insert a row, enter ‘select_one sex’ in ‘type’, ‘Sex’ in ‘name’, ‘Sex of the head of the household’ in ‘label’, ‘true’ in ‘required’. In the ‘choices’ tab, insert two rows with ‘sex’ in ‘list_name’ for both, and ‘male’ – ‘Male’ for ‘name’ and ‘label’ for the first one, and ‘female’ - ‘Female’ for ‘name’ and ‘label’ for the second one.</li>
+<li>Save</li>
+<li>Go on your KoBoToolbox account and click on ‘New’</li>
+<li>Click on ‘Upload an XLSForm’</li>
+<li>Upload the file you created ‘test2.xls’</li>
+<li>Click on ‘Create project’ (keep the name ‘test2’)</li>
+<li>Preview the form. You can also go on ‘Edit’ (pencil icon) to see the changes that have been made to the form</li>
+</ul>
+</div>
+<div id="adding-cascading-questions" class="section level3" number="2.1.6">
+<h3>
+<span class="header-section-number">2.1.6</span> Adding cascading questions<a class="anchor" aria-label="anchor" href="#adding-cascading-questions"><i class="fas fa-link"></i></a>
+</h3>
+<ul>
+<li>Save ‘test2.xls’ as ‘test3.xls’.</li>
+<li>In the ‘survey’ tab, add three rows before the question ‘Name of the head of the household’</li>
+<li>In the first row, enter ‘select_one country’ (as type), ‘Country’ (as name), ‘Country’ (as label), ‘true’ (in required). Be careful with the designation of the list_name (no capital C) and the designations of the name and the label (capital C).</li>
+<li>In the second row, enter ‘select_one province’ (as type), ‘Province’ (as name), ‘Province’ (as label), ‘true’ (in required). Be careful with the designation of the list_name (no capital P) and the designations of the name and the label (capital P).</li>
+<li>In the third row, enter ‘select_one district’ (as type), ‘District’ (as name), ‘District’ (as label), ‘true’ (in required). Be careful with the designation of the list_name (no capital D) and the designations of the name and the label (capital D).</li>
+<li>Add a column ‘choice_filter’ (after the column ‘required’). In this column, enter <code>Country=${Country}</code> for the row on Province, and <code>Province=${Province}</code> for the row on District (nothing for the row on Country).</li>
+<li>In the ‘choices’ tab, add two columns ‘Country’ and ‘Province’ (after label)</li>
+<li>Add 14 rows corresponding to the 2 countries (Zimbabwe, Zambia), the 4 provinces (Manicaland, Matebeleland, Southern, Northern) and the 8 districts (Chipinge, Nyanga, Hwange, Beitbridge, Mazabuka, Monze, Mbala, Senga). Enter the right list_name for each (country, province, district), names (with capital letters), and label (with capital letters). For Province names, enter the corresponding Country in the column ‘Country’ you created. For District names, enter the corresponding Province name in the column ‘Province’ you created.</li>
+<li>Save</li>
+<li>Go on your KoBoToolbox account and click on ‘New’</li>
+<li>Click on ‘Upload an XLSForm’</li>
+<li>Upload the file you created ‘test3.xls’</li>
+<li>Click on ‘Create project’ (keep the name ‘test3’)</li>
+<li>Preview the form. You can also go on ‘Edit’ (pencil icon) to see the changes that have been made to the form</li>
+</ul>
+</div>
+<div id="an-example-of-survey" class="section level3" number="2.1.7">
+<h3>
+<span class="header-section-number">2.1.7</span> An example of survey<a class="anchor" aria-label="anchor" href="#an-example-of-survey"><i class="fas fa-link"></i></a>
+</h3>
+<p>Once you are familiar with the basics of KoboToolbox, you can analyse a more complex XLSForm.</p>
+<p>The XLSForm used to build the survey questionnaire in KoboToolBox for the baseline survey of the CGIAR Agroecology Initiave in Zimbabwe can be found here: <a href="https://github.com/FBaudron/Supporting-codesign/blob/main/02-learning-kobo-r/BASELINE%20SURVEY%20TOOL.xlsx" class="uri">https://github.com/FBaudron/Supporting-codesign/blob/main/02-learning-kobo-r/BASELINE%20SURVEY%20TOOL.xlsx</a>. The PDF of the questionnaire is also provided: <a href="https://github.com/FBaudron/Supporting-codesign/blob/main/02-learning-kobo-r/BASELINE%20SURVEY%20TOOL.pdf" class="uri">https://github.com/FBaudron/Supporting-codesign/blob/main/02-learning-kobo-r/BASELINE%20SURVEY%20TOOL.pdf</a>. Feel free to adapt this XLSform to your own use.</p>
+<p>We will use a sample of the data generated from this questionnaire in the next chapter.</p>
+</div>
+</div>
+<div id="resources-to-learn-r" class="section level2" number="2.2">
+<h2>
+<span class="header-section-number">2.2</span> Resources to learn R<a class="anchor" aria-label="anchor" href="#resources-to-learn-r"><i class="fas fa-link"></i></a>
+</h2>
+<p>To work with R[<a href="https://www.r-project.org/" class="uri">https://www.r-project.org/</a>] on your own computer, you need to download the program and install it, and install R-Studio Desktop[<a href="https://posit.co/download/rstudio-desktop/" class="uri">https://posit.co/download/rstudio-desktop/</a>], which is a separate program that makes R easier to use.</p>
+<p>There are many free resources on the web to learn R:</p>
+<ul>
+<li><p><a href="https://cran.r-project.org/doc/contrib/Paradis-rdebuts_en.pdf">R for Beginners by Emmanuel Paradis</a></p></li>
+<li><p><a href="https://www.cyclismo.org/tutorial/R/">R tutorial by Kelly Black</a></p></li>
+<li><p><a href="https://www.stat.auckland.ac.nz/~ihaka/120/Notes/ch02.pdf">Introduction to R by Ross Ihaka</a></p></li>
+<li><p><a href="https://nostarch.com/artofr.htm">The Art of R Programming</a></p></li>
+<li><p><a href="https://www.youtube.com/playlist?list=PLOU2XLYxmsIK9qQfztXeybpHvru-TrqAP">YouTube Playlist</a></p></li>
+</ul>
+</div>
+</div>
+  <div class="chapter-nav">
+<div class="prev"><a href="index.html"><span class="header-section-number">1</span> Introduction</a></div>
+<div class="next"><a href="baselining.html"><span class="header-section-number">3</span> Baselining</a></div>
+</div></main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
+    <nav id="toc" data-toggle="toc" aria-label="On this page"><h2>On this page</h2>
+      <ul class="nav navbar-nav">
+<li><a class="nav-link" href="#learning-kobotoolbox-and-r"><span class="header-section-number">2</span> Learning KoboToolBox and R</a></li>
+<li>
+<a class="nav-link" href="#a-quick-tutorial-on-kobotoolbox"><span class="header-section-number">2.1</span> A quick tutorial on KoboToolbox</a><ul class="nav navbar-nav">
+<li><a class="nav-link" href="#building-a-simple-form-manually"><span class="header-section-number">2.1.1</span> Building a simple form manually</a></li>
+<li><a class="nav-link" href="#filling-forms-on-your-android-device"><span class="header-section-number">2.1.2</span> Filling forms on your android device</a></li>
+<li><a class="nav-link" href="#visualizing-and-downloading-the-collected-data-on-your-computer"><span class="header-section-number">2.1.3</span> Visualizing and downloading the collected data on your computer</a></li>
+<li><a class="nav-link" href="#saving-a-pdf-of-your-questionnaire-to-share-with-colleagues"><span class="header-section-number">2.1.4</span> Saving a PDF of your questionnaire to share with colleagues</a></li>
+<li><a class="nav-link" href="#working-with-an-xlsform"><span class="header-section-number">2.1.5</span> Working with an XLSForm</a></li>
+<li><a class="nav-link" href="#adding-cascading-questions"><span class="header-section-number">2.1.6</span> Adding cascading questions</a></li>
+<li><a class="nav-link" href="#an-example-of-survey"><span class="header-section-number">2.1.7</span> An example of survey</a></li>
+</ul>
+</li>
+<li><a class="nav-link" href="#resources-to-learn-r"><span class="header-section-number">2.2</span> Resources to learn R</a></li>
+</ul>
+
+      <div class="book-extra">
+        <ul class="list-unstyled">
+          
+        </ul>
+</div>
+    </nav>
+</div>
+
+</div>
+</div> <!-- .container -->
+
+<footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
+
+  <div class="col-12 col-md-6 mt-3">
+    <p>"<strong></strong>" was written by . </p>
+  </div>
+
+  <div class="col-12 col-md-6 mt-3">
+    <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>
+  </div>
+
+</div></div>
+</footer>
+</body>
+</html>

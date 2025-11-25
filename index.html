@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Chapter 1 Introduction | supporting_codesign_with_data.knit</title>
+<meta name="description" content="This book presents a set of reproducible, data-driven workflows developed by the CGIAR initiative ‘Transformational Agroecology across Food, Land, and Water Systems’ in Zimbabwe to enhance the codesign process within Living Labs. The workflows integrate KoBoToolBox, an open-access digital platform for participatory data collection, with R, a powerful open-source environment for statistical computing and visualization. Using Mbire District, Zimbabwe, as a case study, the book provides clear, step-by-step guidance for researchers and practitioners on how data can be leveraged at each stage of the codesign process: baselining, understanding farm diversity and selecting representative farms, managing on-farm experiments, evaluating on-farm experiments in a participatory way, and scaling.">
+<meta name="generator" content="bookdown 0.44.1 with bs4_book()">
+<meta property="og:title" content="Chapter 1 Introduction | supporting_codesign_with_data.knit">
+<meta property="og:type" content="book">
+<meta property="og:description" content="This book presents a set of reproducible, data-driven workflows developed by the CGIAR initiative ‘Transformational Agroecology across Food, Land, and Water Systems’ in Zimbabwe to enhance the codesign process within Living Labs. The workflows integrate KoBoToolBox, an open-access digital platform for participatory data collection, with R, a powerful open-source environment for statistical computing and visualization. Using Mbire District, Zimbabwe, as a case study, the book provides clear, step-by-step guidance for researchers and practitioners on how data can be leveraged at each stage of the codesign process: baselining, understanding farm diversity and selecting representative farms, managing on-farm experiments, evaluating on-farm experiments in a participatory way, and scaling.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Chapter 1 Introduction | supporting_codesign_with_data.knit">
+<meta name="twitter:description" content="This book presents a set of reproducible, data-driven workflows developed by the CGIAR initiative ‘Transformational Agroecology across Food, Land, and Water Systems’ in Zimbabwe to enhance the codesign process within Living Labs. The workflows integrate KoBoToolBox, an open-access digital platform for participatory data collection, with R, a powerful open-source environment for statistical computing and visualization. Using Mbire District, Zimbabwe, as a case study, the book provides clear, step-by-step guidance for researchers and practitioners on how data can be leveraged at each stage of the codesign process: baselining, understanding farm diversity and selecting representative farms, managing on-farm experiments, evaluating on-farm experiments in a participatory way, and scaling.">
+<!-- JS --><script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.6/clipboard.min.js" integrity="sha256-inc5kl9MA1hkeYUt+EC3BhlIgyp/2jDIyBLS6k3UxPI=" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/fuse.js/6.4.6/fuse.js" integrity="sha512-zv6Ywkjyktsohkbp9bb45V6tEMoWhzFzXis+LrMehmJZZSys19Yxf1dopHx7WzIKxr5tK2dVcYmaCk2uqdjF4A==" crossorigin="anonymous"></script><script src="https://kit.fontawesome.com/6ecbd6c532.js" crossorigin="anonymous"></script><script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<link href="libs/bootstrap-4.6.0/bootstrap.min.css" rel="stylesheet">
+<script src="libs/bootstrap-4.6.0/bootstrap.bundle.min.js"></script><script src="libs/bs3compat-0.9.0/transition.js"></script><script src="libs/bs3compat-0.9.0/tabs.js"></script><script src="libs/bs3compat-0.9.0/bs3compat.js"></script><link href="libs/bs4_book-1.0.0/bs4_book.css" rel="stylesheet">
+<script src="libs/bs4_book-1.0.0/bs4_book.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.38.0/autocomplete.jquery.min.js" integrity="sha512-GU9ayf+66Xx2TmpxqJpliWbT5PiGYxpaG8rfnBEk1LL8l1KGkRShhngwdXK1UgqhAzWpZHSiYPc09/NwDQIGyg==" crossorigin="anonymous"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mark.js/8.11.1/mark.min.js" integrity="sha512-5CYOlHXGh6QpOFA/TeTylKLWfB3ftPsde7AnmhuitiTX4K5SqCLBeKro6sPS8ilsz1Q4NRx3v8Ko2IBiszzdww==" crossorigin="anonymous"></script><!-- CSS --><style type="text/css">
+    
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  </style>
+<style type="text/css">
+    /* Used with Pandoc 2.11+ new --citeproc when CSL is used */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+        }
+    .hanging div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }
+  </style>
+</head>
+<body data-spy="scroll" data-target="#toc">
+
+<div class="container-fluid">
+<div class="row">
+  <header class="col-sm-12 col-lg-3 sidebar sidebar-book"><a class="sr-only sr-only-focusable" href="#content">Skip to main content</a>
+
+    <div class="d-flex align-items-start justify-content-between">
+      <h1>
+        <a href="index.html" title=""></a>
+      </h1>
+      <button class="btn btn-outline-primary d-lg-none ml-2 mt-1" type="button" data-toggle="collapse" data-target="#main-nav" aria-expanded="true" aria-controls="main-nav"><i class="fas fa-bars"></i><span class="sr-only">Show table of contents</span></button>
+    </div>
+
+    <div id="main-nav" class="collapse-lg">
+      <form role="search">
+        <input id="search" class="form-control" type="search" placeholder="Search" aria-label="Search">
+</form>
+
+      <nav aria-label="Table of contents"><h2>Table of contents</h2>
+        <ul class="book-toc list-unstyled">
+<li><a class="active" href="index.html"><span class="header-section-number">1</span> Introduction</a></li>
+<li><a class="" href="learning-kobotoolbox-and-r.html"><span class="header-section-number">2</span> Learning KoboToolBox and R</a></li>
+<li><a class="" href="baselining.html"><span class="header-section-number">3</span> Baselining</a></li>
+<li><a class="" href="farm-typologies.html"><span class="header-section-number">4</span> Farm typologies</a></li>
+<li><a class="" href="managing-on-farm-experiments.html"><span class="header-section-number">5</span> Managing on-farm experiments</a></li>
+<li><a class="" href="evaluating-on-farm-experiments.html"><span class="header-section-number">6</span> Evaluating on-farm experiments</a></li>
+<li><a class="" href="scaling.html"><span class="header-section-number">7</span> Scaling</a></li>
+<li><a class="" href="conclusions.html"><span class="header-section-number">8</span> Conclusions</a></li>
+<li><a class="" href="acknowledgments.html">Acknowledgments</a></li>
+<li><a class="" href="references.html">References</a></li>
+</ul>
+
+        <div class="book-extra">
+          
+        </div>
+      </nav>
+</div>
+  </header><main class="col-sm-12 col-md-9 col-lg-7" id="content"><!--bookdown:title:end--><!--bookdown:title:start--><div id="introduction" class="section level1" number="1">
+<h1>
+<span class="header-section-number">1</span> Introduction<a class="anchor" aria-label="anchor" href="#introduction"><i class="fas fa-link"></i></a>
+</h1>
+<div id="purpose-of-this-book" class="section level2" number="1.1">
+<h2>
+<span class="header-section-number">1.1</span> Purpose of this book<a class="anchor" aria-label="anchor" href="#purpose-of-this-book"><i class="fas fa-link"></i></a>
+</h2>
+<p>Living labs - defined as physical or virtual spaces that bring together multiple stakeholders to collaboratively tackle societal challenges, fostering co-creation and real-world testing of solutions <span class="citation">(<a href="references.html#ref-Hossain2019">Hossain, Leminen, and Westerlund 2019</a>)</span> - have become increasingly popular in development-oriented agronomy. However, we observe that such codesign processes nurtured in living labs often favor local knowledge over academic knowledge and are rarely informed by systematically collected data <span class="citation">(<a href="references.html#ref-Baudron2024a">Baudron 2024</a>)</span>.</p>
+<p>While local knowledge is invaluable, relying exclusively on it can inadvertently limit the creativity and problem-solving potential of the codesign process <span class="citation">(<a href="references.html#ref-VanAsten2009">Asten et al. 2009</a>)</span>. In practice, this can lead to innovations that reflect existing practices (e.g., manure management, intercropping, minimum tillage) rather than exploring novel solutions to the key bottlenecks in the systems under study.</p>
+<p>We argue that researchers have a crucial role in generating, organizing, analyzing, and presenting data at every stage of the codesign process — from diagnostic and needs assessment, to prototyping, testing, and evaluation <span class="citation">(<a href="references.html#ref-Giller2008">Giller et al. 2008</a>)</span>. Diagnostics and analytical tools from systems agronomy can help make challenges, opportunities, and trade-offs more explicit, supporting evidence-based decision making and enhancing the creativity of the codesign process.</p>
+<p>At the same time, data cannot simply be presented to Living Lab members in raw form. To be useful in codesign, data must be adapted to the audience, for example through visualizations, simplified tables, interactive tools, or role-playing exercises, while still allowing participants to draw their own conclusions. This approach aligns with the principles of discovery learning, where participants engage actively with information, explore patterns, and derive insights themselves, thereby improving understanding, ownership, and the quality of the codesign outcomes.</p>
+<p>One example of a process where academic knowledge is essential and cannot be substituted by local knowledge is de <em>novo design</em> — the creation of novel cropping or farming systems that break away from existing practices and explore new possibilities <span class="citation">(<a href="references.html#ref-Meynard2012">Meynard, Dedieu, and Bos 2012</a>)</span>. Data-driven and model-based approaches allow researchers to explore alternative designs systematically, which can then feed into the codesign process in Living Labs.</p>
+<p>This book presents a set of reproducible, data-driven workflows integrating KoBoToolBox with R. With the use of examples, the book provides clear, step-by-step guidance for researchers and practitioners on how data can be used to enrich codesign processes. The book was compiled using the bookdown package <span class="citation">(<a href="references.html#ref-bookdown">Xie 2025</a>)</span>, which enables the seamless integration of R code, analytical results, and narrative into a single, fully reproducible document.</p>
+<p>A web version of this book is also available here: XX.</p>
+</div>
+<div id="kobotoolbox-and-r" class="section level2" number="1.2">
+<h2>
+<span class="header-section-number">1.2</span> KoboToolBox and R<a class="anchor" aria-label="anchor" href="#kobotoolbox-and-r"><i class="fas fa-link"></i></a>
+</h2>
+<p>For the workflows in this book to be usable by the largest number, our approach is based on two open-source softwares: <a href="https://www.kobotoolbox.org/"><strong>KoboToolBox</strong></a> and <a href="https://www.r-project.org/"><strong>R</strong></a> operated through <a href="https://posit.co/download/rstudio-desktop/"><strong>R-Studio Desktop</strong></a>. We use these softwares because they are open-source, used by a large community of practice, and under constant development.</p>
+<p>Digital surveys (e.g., using KoboToolBox) are much faster than surveys using pen and paper, reduce errors (no transcription and error trapping during recording) and allow for the data to be immediately available right after it’s collected. Digital surveys also offer the possibility of associating geolocations and multimedia data.</p>
+<p>KoboToolBox is free and open access, and includes a free secured server, with summary analysis and mapping functions (a major advantage of KoboToolBox over alternatives, Figure 1.1). KoboToolBox offers a set of easy to use tools, but complex logics can be built with them. KoboToolBox produces sharable forms and is XLSForm compatible (XLSForm is a simple spreadsheet format for designing digital data-collection forms). Data collection can be done offline. Progress of data collection can be monitored without being on-site. KoboToolBox also provides a question library, and has a growing community of practice and online help.</p>
+<div class="figure" style="text-align: center">
+<span style="display:block;" id="fig:unnamed-chunk-1"></span>
+<img src="images/kobo_server.jpg" alt="Screenshot of the mapping functions of the KoboToolBox server" width="100%"><p class="caption">
+Figure 1.1: Screenshot of the mapping functions of the KoboToolBox server
+</p>
+</div>
+<p>R is an open-source and free software environment (both a language and a program). As a program language software, it offers replicability and shareability (a major difference with ‘point-and-click’ softwares). R has a large online community, is probably one of the most powerful computer environment for data analysis currently available, and became very popular across many disciplines. Amongst other functions, R reads and writes files, manipulates and summarizes data, runs statistical tests and models, and produces well-designed publication-quality plots. The core functionalities of R are extended by hundreds of packages (and growing). R interacts with other softwares, and the size of datasets analyzed is only limited by the machine used.</p>
+</div>
+<div id="structure-of-this-book" class="section level2" number="1.3">
+<h2>
+<span class="header-section-number">1.3</span> Structure of this book<a class="anchor" aria-label="anchor" href="#structure-of-this-book"><i class="fas fa-link"></i></a>
+</h2>
+<p>This book provides a collection of XLSForms (input to KoboToolBox) and well-documented R scripts developed during the implementation of the CGIAR initiative ‘Transformational Agroecology across Food, Land, and Water Systems’[<a href="https://www.cgiar.org/initiative/agroecology/" class="uri">https://www.cgiar.org/initiative/agroecology/</a>], referred to as ‘CGIAR Agroecology Initiative’ in the rest of the document) in Zimbabwe, and that can be adapted to other contexts and projects (Figure 1.2).</p>
+<div class="figure" style="text-align: center">
+<span style="display:block;" id="fig:unnamed-chunk-2"></span>
+<img src="images/workflow.jpg" alt="Workflow used in the CGIAR Agroecology initiative in Zimbabwe to support the codesign process with data, using two open-source softwares: KoboToolBox and R" width="80%"><p class="caption">
+Figure 1.2: Workflow used in the CGIAR Agroecology initiative in Zimbabwe to support the codesign process with data, using two open-source softwares: KoboToolBox and R
+</p>
+</div>
+<p>As such, the book is structured around five main chapters:</p>
+<ul>
+<li><p>Baselining: collecting data from farm surveys and subjecting them to summary statistics (Chapter 3)</p></li>
+<li><p>Understanding farm diversity and selecting representative farms: farm typologies and stratified samples (Chapter 4)</p></li>
+<li><p>Managing on-farm experiments: collecting and handling data efficiently (Chapter 5)</p></li>
+<li><p>Evaluating on-farm experiments in a participatory way: use of Shiny apps (Chapter 6)</p></li>
+<li><p>Scaling: technology extrapolation domains (Chapter 7)</p></li>
+</ul>
+</div>
+<div id="mbire-district-as-a-case-study" class="section level2" number="1.4">
+<h2>
+<span class="header-section-number">1.4</span> Mbire District as a case study<a class="anchor" aria-label="anchor" href="#mbire-district-as-a-case-study"><i class="fas fa-link"></i></a>
+</h2>
+<p>This book uses data from Mbire District as a case study. Mbire District is located in Northern Zimbabwe (Figure 1.3) and is part of the Mid-Zambezi Valley, which is formed by the former floodplains of the Zambezi River between the Victoria Falls and Cabora Bassa Lake, at an average elevation of 400 m above sea level. The Mid-Zambezi Valley has a dry tropical climate, with low and very variable annual rainfall (on average between 450 and 650 mm per year) and a mean annual temperature of about 25°C. Two seasons are clearly defined: a rainy season from December to March and a long dry season from April to November.</p>
+<p>Although the study area is communal land (i.e., state-owned land designated for small-scale family farming), it hosts significant wildlife populations <span class="citation">(<a href="references.html#ref-Gaidet2003">Gaidet, Fritz, and Nyahuma 2003</a>)</span>, and is characterized by high biodiversity: over 40 large mammal, 200 bird and 700 plant species have been recorded <span class="citation">(<a href="references.html#ref-Coid2001">Coid et al. 2001</a>)</span>. It is an area of great importance for the conservation of many emblematic African mammals including the African savanna elephant (<em>Loxodonta Africana</em>), the Cape buffalo (<em>Syncerus caffer caffer</em>), the African lion (<em>Panthera leo</em>), and the African wild dog (<em>Lycaon pictus</em>).</p>
+<p>Mbire was one of the first districts in Zimbabwe to implement the world-renowned Communal Area Management Programme for Indigenous Resources (CAMPFIRE) in 1989 <span class="citation">(<a href="references.html#ref-Taylor2009">Taylor 2009</a>)</span>. CAMPFIRE enables local communities, through their local government, to manage wildlife as an economic asset for rural development, and is considered one of the earliest programmes worldwide expressing the ‘new conservation approach’ <span class="citation">(<a href="references.html#ref-Hulme1999">Hulme and Murphree 1999</a>)</span>.</p>
+<p>The rich biodiversity of Mbire is threatened by rapid land cover change that was earlier driven by cotton production <span class="citation">(<a href="references.html#ref-Baudron2011a">Baudron et al. 2011</a>)</span>, and more recently by livestock production <span class="citation">(<a href="references.html#ref-Baudron2022">Baudron et al. 2022</a>)</span>. Wildlife imposes significant costs on local people in the form of crop destruction, livestock predation and human death and injuries, calling for urgent solutions (including landscape designs) that reduce these costs while maximizing benefits from nature.</p>
+<p>Several projects implemented by CIRAD and/or CIMMYT have aimed at increasing agricultural productivity in the District with minimum negative consequences for biodiversity, including the project <a href="https://agritrop.cirad.fr/314708/1/ID314708.pdf">Conservation de la Biodiversité dans la Vallée du Zambèze après Eradication de la Mouche Tse Tse</a> from 1997 to 2003, the project <a href="https://umr-astre.cirad.fr/recherche/projets/parsel">Public-Private-Community Partnerships to improve food security and livelihoods in the South East Lowveld and Mid Zambezi Valley</a> from 2009 to 2011, the research program <a href="https://www.competingclaims.nl/CC/Home.html">Competing Claims on Natural Resources</a> from 2006 to 2011, the CGIAR Agroecology Initiative from 2022 to 2024, and the CGIAR <a href="https://www.cgiar.org/cgiar-research-porfolio-2025-2030/multifunctional-landscapes/">Multifunctional Landscapes program</a> from 2025 to date.</p>
+<div class="figure" style="text-align: center">
+<span style="display:block;" id="fig:unnamed-chunk-3"></span>
+<img src="supporting_codesign_with_data_files/figure-html/unnamed-chunk-3-1.png" alt="Location of Mbire District on an orthographic projection of elevation and country boundaries" width="100%"><p class="caption">
+Figure 1.3: Location of Mbire District on an orthographic projection of elevation and country boundaries
+</p>
+</div>
+<p>Codes to produce the map of Figure 1.3 on R can be found here: <a href="https://github.com/FBaudron/Supporting-codesign/blob/main/01-introduction/map_site.R" class="uri">https://github.com/FBaudron/Supporting-codesign/blob/main/01-introduction/map_site.R</a>.</p>
+
+</div>
+</div>
+  <div class="chapter-nav">
+<div class="empty"></div>
+<div class="next"><a href="learning-kobotoolbox-and-r.html"><span class="header-section-number">2</span> Learning KoboToolBox and R</a></div>
+</div></main><div class="col-md-3 col-lg-2 d-none d-md-block sidebar sidebar-chapter">
+    <nav id="toc" data-toggle="toc" aria-label="On this page"><h2>On this page</h2>
+      <ul class="nav navbar-nav">
+<li><a class="nav-link" href="#introduction"><span class="header-section-number">1</span> Introduction</a></li>
+<li><a class="nav-link" href="#purpose-of-this-book"><span class="header-section-number">1.1</span> Purpose of this book</a></li>
+<li><a class="nav-link" href="#kobotoolbox-and-r"><span class="header-section-number">1.2</span> KoboToolBox and R</a></li>
+<li><a class="nav-link" href="#structure-of-this-book"><span class="header-section-number">1.3</span> Structure of this book</a></li>
+<li><a class="nav-link" href="#mbire-district-as-a-case-study"><span class="header-section-number">1.4</span> Mbire District as a case study</a></li>
+</ul>
+
+      <div class="book-extra">
+        <ul class="list-unstyled">
+          
+        </ul>
+</div>
+    </nav>
+</div>
+
+</div>
+</div> <!-- .container -->
+
+<footer class="bg-primary text-light mt-5"><div class="container"><div class="row">
+
+  <div class="col-12 col-md-6 mt-3">
+    <p>"<strong></strong>" was written by . </p>
+  </div>
+
+  <div class="col-12 col-md-6 mt-3">
+    <p>This book was built by the <a class="text-light" href="https://bookdown.org">bookdown</a> R package.</p>
+  </div>
+
+</div></div>
+</footer>
+</body>
+</html>
