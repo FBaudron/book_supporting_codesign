@@ -125,7 +125,6 @@
 
 
 
-\usepackage{float}
 \usepackage{booktabs}
 \usepackage{longtable}
 \usepackage{array}
@@ -226,7 +225,7 @@ One example of a process where academic knowledge is essential and cannot be sub
 
 This book presents a set of reproducible, data-driven workflows integrating KoBoToolBox with R. With the use of examples, the book provides clear, step-by-step guidance for researchers and practitioners on how data can be used to enrich codesign processes. The book was compiled using the bookdown package \citep{bookdown}, which enables the seamless integration of R code, analytical results, and narrative into a single, fully reproducible document.
 
-A web version of this book is also available here: XX.
+A web version of this book is also available here: \url{https://agritrop.cirad.fr/615910/}.
 
 \hypertarget{kobotoolbox-and-r}{%
 \section{KoboToolBox and R}\label{kobotoolbox-and-r}}
@@ -251,9 +250,9 @@ R is an open-source and free software environment (both a language and a program
 \hypertarget{structure-of-this-book}{%
 \section{Structure of this book}\label{structure-of-this-book}}
 
-This book provides a collection of XLSForms (input to KoboToolBox) and well-documented R scripts developed during the implementation of the CGIAR initiative `Transformational Agroecology across Food, Land, and Water Systems'{[}\url{https://www.cgiar.org/initiative/agroecology/}{]}, referred to as `CGIAR Agroecology Initiative' in the rest of the document) in Zimbabwe, and that can be adapted to other contexts and projects (Figure 1.2).
+This book provides a collection of XLSForms (input to KoboToolBox) and well-documented R scripts developed during the implementation of the \href{https://www.cgiar.org/initiative/agroecology/}{CGIAR initiative `Transformational Agroecology across Food, Land, and Water Systems'}, referred to as `CGIAR Agroecology Initiative' in the rest of the document) in Zimbabwe, and that can be adapted to other contexts and projects (Figure 1.2).
 
-\begin{figure}[H]
+\begin{figure}
 
 {\centering \includegraphics[width=0.8\linewidth]{images/workflow} 
 
@@ -288,7 +287,7 @@ Mbire was one of the first districts in Zimbabwe to implement the world-renowned
 
 The rich biodiversity of Mbire is threatened by rapid land cover change that was earlier driven by cotton production \citep{Baudron2011a}, and more recently by livestock production \citep{Baudron2022}. Wildlife imposes significant costs on local people in the form of crop destruction, livestock predation and human death and injuries, calling for urgent solutions (including landscape designs) that reduce these costs while maximizing benefits from nature.
 
-Several projects implemented by CIRAD and/or CIMMYT have aimed at increasing agricultural productivity in the District with minimum negative consequences for biodiversity, including the project \href{https://agritrop.cirad.fr/314708/1/ID314708.pdf}{Conservation de la Biodiversité dans la Vallée du Zambèze après Eradication de la Mouche Tse Tse} from 1997 to 2003, the project \href{https://umr-astre.cirad.fr/recherche/projets/parsel}{Public-Private-Community Partnerships to improve food security and livelihoods in the South East Lowveld and Mid Zambezi Valley} from 2009 to 2011, the research program \href{https://www.competingclaims.nl/CC/Home.html}{Competing Claims on Natural Resources} from 2006 to 2011, the CGIAR Agroecology Initiative from 2022 to 2024, and the CGIAR \href{https://www.cgiar.org/cgiar-research-porfolio-2025-2030/multifunctional-landscapes/}{Multifunctional Landscapes program} from 2025 to date.
+Several projects implemented by CIRAD and/or CIMMYT have aimed at increasing agricultural productivity in the District with minimum negative consequences for biodiversity, including the project \href{https://agritrop.cirad.fr/314708/1/ID314708.pdf}{Conservation de la Biodiversité dans la Vallée du Zambèze après Eradication de la Mouche Tse Tse} from 1997 to 2003, the project \href{https://umr-astre.cirad.fr/recherche/projets/parsel}{Public-Private-Community Partnerships to improve food security and livelihoods in the South East Lowveld and Mid Zambezi Valley} from 2009 to 2011, the research program \href{https://www.competingclaims.nl/CC/Home.html}{Competing Claims on Natural Resources} from 2006 to 2011, the CGIAR Agroecology Initiative from 2022 to 2024, and the CGIAR \href{https://www.cgiar.org/cgiar-research-porfolio-2025-2030/multifunctional-landscapes/}{`Multifunctional Landscapes' program} from 2025 to date.
 
 \begin{figure}
 
@@ -352,7 +351,7 @@ To get familiar with KoboToolBox, follow the steps below.
 \begin{itemize}
 \tightlist
 \item
-  Follow the steps here: \url{https://support.kobotoolbox.org/en/articles/592395-collecting-data-with-kobocollect-on-android}
+  Follow the steps here: \url{https://support.kobotoolbox.org/data_collection_kobocollect.html}
 \item
   Use this URL: \url{https://kc.kobotoolbox.org}, your user name and your password
 \item
@@ -471,7 +470,7 @@ We will use a sample of the data generated from this questionnaire in the next c
 \hypertarget{resources-to-learn-r}{%
 \section{Resources to learn R}\label{resources-to-learn-r}}
 
-To work with R{[}\url{https://www.r-project.org/}{]} on your own computer, you need to download the program and install it, and install R-Studio Desktop{[}\url{https://posit.co/download/rstudio-desktop/}{]}, which is a separate program that makes R easier to use.
+To work with \href{https://www.r-project.org/}{R} on your own computer, you need to download the program and install it, and install \href{https://posit.co/download/rstudio-desktop/}{R-Studio Desktop}, which is a separate program that makes R easier to use.
 
 There are many free resources on the web to learn R:
 
@@ -2304,13 +2303,13 @@ Call:
                      Number of trees: 1500
 No. of variables tried at each split: 6
 
-        OOB estimate of  error rate: 15.56%
+        OOB estimate of  error rate: 14.79%
 Confusion matrix:
    1  2  3  4 class.error
-1 44  9  0 10  0.30158730
-2  3 63  3  0  0.08695652
+1 43 10  1  9  0.31746032
+2  3 64  2  0  0.07246377
 3  0  0 56  4  0.06666667
-4  4  0  7 54  0.16923077
+4  3  0  6 56  0.13846154
 \end{verbatim}
 
 Next, we plot variable importance.
@@ -2879,7 +2878,7 @@ In this chapter, we focus on the participatory evaluation of on-farm experiments
 
 Shiny apps are interactive web applications built directly in R. They allow users to explore data dynamically --- e.g., by selecting seasons or indicators --- without requiring any programming knowledge. Because graphs and summaries update automatically when the user changes a selection, Shiny provides an intuitive interface for collective interpretation of results. These digital tools also enable farmers to see how their own fields contribute to wider patterns, creating a space where observations, interpretations, and preferences can be discussed openly. In this way, the Shiny app acts as a bridge between quantitative measurements and farmers' qualitative, experiential knowledge, helping transform experimental results into practical insights for decision-making.
 
-Download the dataset used throughout this chapter here: \url{https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/Data\%20for\%20shiny\%20Mbire.xlsx}.
+Download the dataset used throughout this chapter here: \url{https://github.com/FBaudron/Supporting-codesign/blob/main/06-evaluating-experiments/DATA\%20FOR\%20SHINY.xlsx}.
 
 The data were collected on sorghum over two seasons and include pest incidence and severity, crop yield, and farmers' overall evaluation of the three experimental treatments: conventional practice (CONV), conservation agriculture (CA), and push--pull (PPULL). The next code chunk loads the raw dataset, prepares factor variables, and separates the two seasons for later comparisons.
 
@@ -3805,7 +3804,7 @@ We convert the raster (and the centroid) to a dataframe, assign ordered factor l
 \hypertarget{conclusions}{%
 \chapter{Conclusions}\label{conclusions}}
 
-This book demonstrates that data can enrich every step of the codesign process, from the diagnostic stage, to the testing and validation stage, and the evaluation stage. Although related scripts have been presented sequentially, the process should be seen as iterative, rather than linear, as described for example in the DEED (Describe, Explain, Explore, Design) cycle {[}\citet{Giller2008}; Falconnier2017{]}.
+This book demonstrates that data can enrich every step of the codesign process, from the diagnostic stage, to the testing and validation stage, and the evaluation stage. Although related scripts have been presented sequentially, the process should be seen as iterative, rather than linear, as described for example in the DEED (Describe, Explain, Explore, Design) cycle \citep{Giller2008, Falconnier2017}.
 
 Negotiation is at the center of this process. The role of quantitative analysis (e.g., methods presented in this book) is to make on-going negotiations more explicit, creative and equitable. This implies a nonpartisan posture from researchers towards particular technologies and implies that the main function of living labs may be to serve as negotiation platforms \citep{Moruzzo2024}.
 
